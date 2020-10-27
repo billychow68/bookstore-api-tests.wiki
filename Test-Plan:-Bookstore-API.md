@@ -5,29 +5,42 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Create user endpoint:** [Account/Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserPost)
-    - [ ] {"userName": "", "password": ""}
-    - [ ] {"userName": <VALID>, "password": ""}
-    - [ ] {"userName": "", "password": <VALID>}
-    - [ ] {}
-    - [ ] {"userName": <VALID>}
-    - [ ] {"password": <VALID>}
-    - [ ] {"userName": <VALID>, "password": <VALID>}
-    - [ ] {"userName": <VALID>, "password": <MISSING_DIGIT>}
-    - [ ] {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
-    - [ ] {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
-    - [ ] {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
-    - [ ] {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
-    - [ ] {"userName": <VALID>, "password": <8_CHARS_LONG>}
-    - [ ] {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [ ] Return code 201 success
-    - [ ] Return code 404 error `{
-  "code": 0,
-  "message": "string"
-}`
-    - [ ] Return code 406 error `{
-  "code": 0,
-  "message": "string"
-}`
-    - [ ] 
-    * Note: No info on userName policy.
+    - [ ] Body: {"userName": "", "password": ""}
+    - [ ] Body: {"userName": <VALID>, "password": ""}
+    - [ ] Body: {"userName": "", "password": <VALID>}
+    - [ ] Body: {}
+    - [ ] Body: {"userName": <VALID>}
+    - [ ] Body: {"password": <VALID>}
+    - [ ] Body: {"userName": <VALID>, "password": <VALID>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+    - [ ] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+    - [ ] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+    - [ ] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
+    - [ ] Response code: 201 success
+    - [ ] Response code: 404 error
+    - [ ] Response code: 406 error
+
+***
+
+- [ ] **Generate token endpoint:** [Account/Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
+    - [ ] Body: {"userName": "", "password": ""}
+    - [ ] Body: {"userName": <VALID>, "password": ""}
+    - [ ] Body: {"userName": "", "password": <VALID>}
+    - [ ] Body: {}
+    - [ ] Body: {"userName": <VALID>}
+    - [ ] Body: {"password": <VALID>}
+    - [ ] Body: {"userName": <VALID>, "password": <VALID>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+    - [ ] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+    - [ ] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+    - [ ] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+    - [ ] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
+    - [ ] Response code: 200 success
+    - [ ] Response code: 400 error
+
 ***
