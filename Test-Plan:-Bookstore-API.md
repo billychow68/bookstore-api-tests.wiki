@@ -8,9 +8,9 @@ Reference: https://demoqa.com/swagger
     - [X] Body: {"userName": "", "password": ""}
     - [X] Body: {"userName": <VALID>, "password": ""}
     - [X] Body: {"userName": "", "password": <VALID>}
-    - [ ] Body: {}
-    - [ ] Body: {"userName": <VALID>}
-    - [ ] Body: {"password": <VALID>}
+    - [X] Body: {}
+    - [X] Body: {"userName": <VALID>}
+    - [X] Body: {"password": <VALID>}
     - [X] Body: {"userName": <VALID>, "password": <VALID>}
     - [X] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
     - [X] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
