@@ -22,6 +22,7 @@ Reference: https://demoqa.com/swagger
     - [X] Response code: 201 success
     - [ ] Response code: 404 error
     - [X] Response code: 406 error
+    - [ ] Create a user that already exist
 
 ***
 
@@ -42,6 +43,8 @@ Reference: https://demoqa.com/swagger
     - [ ] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
     - [ ] Response code: 200 success
     - [ ] Response code: 400 error
+    - [ ] Authorize a user that is already authorized
+    - [ ] Authorize that doesn't exist
 
 ***
 
