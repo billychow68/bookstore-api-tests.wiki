@@ -5,23 +5,24 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Create user endpoint:** [Account/Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserPost)
-    - [X] Body: {"userName": "", "password": ""}
-    - [X] Body: {"userName": <VALID>, "password": ""}
-    - [X] Body: {"userName": "", "password": <VALID>}
-    - [X] Body: {}
-    - [X] Body: {"userName": <VALID>}
-    - [X] Body: {"password": <VALID>}
-    - [X] Body: {"userName": <VALID>, "password": <VALID>}
-    - [X] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
-    - [X] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
-    - [X] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
-    - [X] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
-    - [X] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
-    - [X] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
-    - [X] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [X] Response code: 201 success
+    - [x] : TestAccountAPI::test_create_user_with_invalid_input()
+        - [x] Body: {"userName": "", "password": ""}
+        - [x] Body: {"userName": <VALID>, "password": ""}
+        - [x] Body: {"userName": "", "password": <VALID>}
+        - [x] Body: {}
+        - [x] Body: {"userName": <VALID>}
+        - [x] Body: {"password": <VALID>}
+        - [x] Body: {"userName": <VALID>, "password": <VALID>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+        - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+        - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+        - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
+    - [x] Response code: 201 success
     - [ ] Response code: 404 error
-    - [X] Response code: 406 error
+    - [x] Response code: 406 error
     - [ ] Create a user that already exist
 
 ***
