@@ -43,9 +43,7 @@ Reference: https://demoqa.com/swagger
     - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
     - [ ] Response code: 200 success
     - [x] Response code: 400 error
-    - [ ] Authorize a user that is already authorized
-    - [ ] Authorize that doesn't exist
-
+    - [ ] Generate multiple tokens for the same user
 ***
 
 - [ ] **Authorized endpoint:** [Account/Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
@@ -68,4 +66,6 @@ Reference: https://demoqa.com/swagger
     - [ ] Response code: 200 success
     - [ ] Response code: 400 error
     - [ ] Response code: 404 error
+    - [ ] Authorize a user that is already authorized
+    - [ ] Authorize that doesn't exist
 ***
