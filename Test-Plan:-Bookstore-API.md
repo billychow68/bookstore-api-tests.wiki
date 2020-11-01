@@ -41,7 +41,7 @@ Reference: https://demoqa.com/swagger
     - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
     - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
     - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [ ] Response code: 200 success
+    - [x] Response code: 200 success
     - [x] Response code: 400 error
     - [ ] Generate multiple tokens for the same user
 ***
