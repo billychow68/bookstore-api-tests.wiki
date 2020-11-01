@@ -52,20 +52,20 @@ Reference: https://demoqa.com/swagger
 - [ ] **Authorized endpoint:** [Account/Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
     - [ ] User is authorized (have generated the token)
     - [ ] User it not authorized (haven't generated the token)
-    - [ ] Body: {"userName": "", "password": ""}
-    - [ ] Body: {"userName": <VALID>, "password": ""}
-    - [ ] Body: {"userName": "", "password": <VALID>}
-    - [ ] Body: {}
-    - [ ] Body: {"userName": <VALID>}
-    - [ ] Body: {"password": <VALID>}
-    - [ ] Body: {"userName": <VALID>, "password": <VALID>}
-    - [ ] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
-    - [ ] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
-    - [ ] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
-    - [ ] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
-    - [ ] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
-    - [ ] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
-    - [ ] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
+    - [x] Body: {"userName": "", "password": ""}
+    - [x] Body: {"userName": <VALID>, "password": ""}
+    - [x] Body: {"userName": "", "password": <VALID>}
+    - [x] Body: {}
+    - [x] Body: {"userName": <VALID>}
+    - [x] Body: {"password": <VALID>}
+    - [x] Body: {"userName": <VALID>, "password": <VALID>}
+    - [x] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+    - [x] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+    - [x] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+    - [x] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+    - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+    - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+    - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
     - [ ] Response code: 200 success
     - [ ] Response code: 400 error
     - [ ] Response code: 404 error
