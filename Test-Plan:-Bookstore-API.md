@@ -28,6 +28,31 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Generate token endpoint:** [Account/Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
+    - [x] : TestAccountAPI::test_generate_token_with_invalid_input()
+        - [x] Body: {"userName": "", "password": ""}
+        - [x] Body: {"userName": <VALID>, "password": ""}
+        - [x] Body: {"userName": "", "password": <VALID>}
+        - [x] Body: {}
+        - [x] Body: {"userName": <VALID>}
+        - [x] Body: {"password": <VALID>}
+        - [x] Body: {"userName": <VALID>, "password": <VALID>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+        - [x] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+        - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+        - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+        - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
+    - [ ] Response code: 200 success
+    - [ ] Response code: 400 error
+    - [ ] Authorize a user that is already authorized
+    - [ ] Authorize that doesn't exist
+
+***
+
+- [ ] **Authorized endpoint:** [Account/Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
+    - [ ] User is authorized (have generated the token)
+    - [ ] User it not authorized (haven't generated the token)
     - [ ] Body: {"userName": "", "password": ""}
     - [ ] Body: {"userName": <VALID>, "password": ""}
     - [ ] Body: {"userName": "", "password": <VALID>}
@@ -42,30 +67,6 @@ Reference: https://demoqa.com/swagger
     - [ ] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
     - [ ] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
     - [ ] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [ ] Response code: 200 success
-    - [ ] Response code: 400 error
-    - [ ] Authorize a user that is already authorized
-    - [ ] Authorize that doesn't exist
-
-***
-
-- [ ] **Authorized endpoint:** [Account/Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
-    - [ ] User is authorized (have generated the token)
-    - [ ] User it not authorized (haven't generated the token)
-    - [x] Body: {"userName": "", "password": ""}
-    - [x] Body: {"userName": <VALID>, "password": ""}
-    - [x] Body: {"userName": "", "password": <VALID>}
-    - [x] Body: {}
-    - [x] Body: {"userName": <VALID>}
-    - [x] Body: {"password": <VALID>}
-    - [x] Body: {"userName": <VALID>, "password": <VALID>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
-    - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
-    - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
-    - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
     - [ ] Response code: 200 success
     - [ ] Response code: 400 error
     - [ ] Response code: 404 error
