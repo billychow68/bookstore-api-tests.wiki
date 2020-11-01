@@ -26,7 +26,7 @@ Reference: https://demoqa.com/swagger
 
 ***
 
-- [ ] **Generate token endpoint:** [Account/Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
+- [x] **Generate token endpoint:** [Account/Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
     - [x] Body: {"userName": "", "password": ""}
     - [x] Body: {"userName": <VALID>, "password": ""}
     - [x] Body: {"userName": "", "password": <VALID>}
