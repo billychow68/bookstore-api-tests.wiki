@@ -21,8 +21,8 @@ Reference: https://demoqa.com/swagger
     - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
     - [x] Response code: 201 success
     - [ ] Response code: 404 error
-    - [x] Response code: 406 error
-    - [ ] Create a user that already exist
+    - [x] Response code: 406 error (i.e. "User exists!")
+    - [x] Create a duplicate user
 
 ***
 
