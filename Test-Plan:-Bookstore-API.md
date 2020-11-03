@@ -5,24 +5,23 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Create user endpoint:** [POST /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserPost)
-    - [x] Body: {"userName": "", "password": ""}
-    - [x] Body: {"userName": <VALID>, "password": ""}
-    - [x] Body: {"userName": "", "password": <VALID>}
-    - [x] Body: {}
-    - [x] Body: {"userName": <VALID>}
-    - [x] Body: {"password": <VALID>}
-    - [x] Body: {"userName": <VALID>, "password": <VALID>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_DIGIT>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
-    - [x] Body: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
-    - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
-    - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
-    - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [x] Response code: 201 success
-    - [ ] Response code: 404 error
-    - [x] Response code: 406 error (i.e. "User exists!")
-    - [x] Create a duplicate user
+    - [x] [+] Test user creation with valid payload (status_code: 201)
+    - [x] [-] Test duplicate user creation ("User exists!")
+    - [ ] [-] Test ? (status code: 406 Not Acceptable)
+    - [x] [-] Test user creation with invalid payload: {"userName": "", "password": ""}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": ""}
+    - [x] [-] Test user creation with invalid payload: {"userName": "", "password": <VALID>}
+    - [x] [-] Test user creation with invalid payload: {}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>}
+    - [x] [-] Test user creation with invalid payload: {"password": <VALID>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <VALID>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <MISSING_DIGIT>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <MISSING_UPPER_CASE_LETTER>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <MISSING_LOWER_CASE_LETTER>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <MISSING_SPEC_CHAR>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <8_CHARS_LONG>}
+    - [x] [-] Test user creation with invalid payload: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
 
 ***
 
@@ -41,7 +40,6 @@ Reference: https://demoqa.com/swagger
     - [x] Body: {"userName": <VALID>, "password": <LESS_THAN_8_CHARS_LONG>}
     - [x] Body: {"userName": <VALID>, "password": <8_CHARS_LONG>}
     - [x] Body: {"userName": <VALID>, "password": <GREATER_THAN_8_CHARS_LONG>}
-    - [x] Response code: 200 success
     - [x] Response code: 400 error
     - [x] Generate multiple tokens for the same user
 ***
