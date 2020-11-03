@@ -84,8 +84,8 @@ Reference: https://demoqa.com/swagger
 - [ ] **Delete user endpoint:** [DELETE /Account/v1/User/{UUID}](https://demoqa.com/swagger/#/Account/AccountV1UserByUserIdDelete)
     - [ ] [+] Test deleting user with valid input using basic auth
     - [ ] [+] Test deleting user with valid input using token
-    - [ ] [-] Test _user not found_ using basic auth (invalid UUID, valid username/password)
-    - [ ] [-] Test _user not found_ using token (invalid UUID, valid token)
+    - [ ] [-] Test _User Id not correct!_ using basic auth (invalid UUID, valid username/password)
+    - [ ] [-] Test _User Id not correct!_ using token (invalid UUID, valid token)
     - [ ] [-] Test _user not authorized_ using basic auth (valid UUID, invalid username/password)
     - [ ] [-] Test _user not authorized_ using token (valid UUID, invalid token)
     - [ ] [-] 
