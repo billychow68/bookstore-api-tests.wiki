@@ -4,7 +4,7 @@ Reference: https://demoqa.com/swagger
 
 ***
 
-- [ ] **Create user endpoint:** [Account/Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserPost)
+- [ ] **Create user endpoint:** [POST /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserPost)
     - [x] Body: {"userName": "", "password": ""}
     - [x] Body: {"userName": <VALID>, "password": ""}
     - [x] Body: {"userName": "", "password": <VALID>}
@@ -26,7 +26,7 @@ Reference: https://demoqa.com/swagger
 
 ***
 
-- [x] **Generate token endpoint:** [Account/Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
+- [x] **Generate token endpoint:** [POST /Account/v1/GenerateToken](https://demoqa.com/swagger/#/Account/AccountV1GenerateTokenPost)
     - [x] Body: {"userName": "", "password": ""}
     - [x] Body: {"userName": <VALID>, "password": ""}
     - [x] Body: {"userName": "", "password": <VALID>}
@@ -46,7 +46,7 @@ Reference: https://demoqa.com/swagger
     - [x] Generate multiple tokens for the same user
 ***
 
-- [ ] **Authorized endpoint:** [Account/Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
+- [ ] **Authorized endpoint:** [POST /Account/v1/Authorized](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
     - [ ] User is authorized (have generated the token)
     - [ ] User it not authorized (haven't generated the token)
     - [ ] Body: {"userName": "", "password": ""}
@@ -68,4 +68,13 @@ Reference: https://demoqa.com/swagger
     - [ ] Response code: 404 error
     - [ ] Authorize a user that is already authorized
     - [ ] Authorize that doesn't exist
+***
+
+- [ ] **Get user endpoint:** [GET /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
+    - [ ] Get valid user (authorization: Basic Auth, status_code: 200 Success)
+    - [ ] Get valid user (authorization: Bearer token, status_code: 200 Success)
+    - [ ] Get valid user (status_code: 401 Unauthorized)
+    - [ ] Attempt to get invalid user
+    - [ ] Attempt to get a user without {UUID}
+    - [ ] 
 ***
