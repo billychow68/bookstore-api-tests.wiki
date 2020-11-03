@@ -71,7 +71,7 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Get user endpoint:** [GET /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
-    - [ ] Get valid user (authorization: Basic Auth, status_code: 200 Success)
+    - [x] Get valid user (authorization: Basic Auth, status_code: 200 Success)
     - [ ] Get valid user (authorization: Bearer token, status_code: 200 Success)
     - [ ] Get valid user (status_code: 401 Unauthorized)
     - [ ] Attempt to get invalid user
