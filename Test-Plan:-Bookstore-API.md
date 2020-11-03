@@ -70,7 +70,7 @@ Reference: https://demoqa.com/swagger
     - [ ] Authorize that doesn't exist
 ***
 
-- [ ] **Get user endpoint:** [GET /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1AuthorizedPost)
+- [ ] **Get user endpoint:** [GET /Account/v1/User](https://demoqa.com/swagger/#/Account/AccountV1UserByUserIdGet)
     - [x] [+] Test getting user with valid input using basic auth
     - [ ] [+] Test getting user with valid input using token
     - [x] [-] Test _user not found_ using basic auth (invalid UUID, valid username/password)
@@ -80,3 +80,4 @@ Reference: https://demoqa.com/swagger
     - [ ] [-] 
     - [ ] ...
 ***
+
