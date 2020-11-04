@@ -5,7 +5,7 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Get books endpoint:** [GET /BookStore/v1/Books](https://demoqa.com/swagger/#/BookStore/BookStoreV1BooksGet)
-    - [] [+] Test retrieval of books
+    - [ ] [+] Test retrieval of books
     - [ ] ...
 
 ***
