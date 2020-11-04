@@ -15,7 +15,7 @@ Reference: https://demoqa.com/swagger
     - [ ] [+] Add several books to user collection
     - [ ] [+] Add all books to user collection
     - [ ] [-] Add 0 books (none specified) to user collection
-    - [ ] [-] Attempt to add 0 books (invalid ISBN) to user collection
+    - [ ] [-] Attempt to add a book (invalid ISBN) to user collection
     - [ ] ...
 
 ***
