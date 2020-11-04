@@ -20,6 +20,15 @@ Reference: https://demoqa.com/swagger
 
 ***
 
+- [ ] **Delete books from user collection endpoint:** [DELETE /BookStore/v1/Books](https://demoqa.com/swagger/#/BookStore/BookStoreV1BooksPost)
+    - [x] [+] Test book deletion from user collection success
+    - [ ] [-] Test book deletion failure due to "User Id not correct!"
+    - [ ] [-] Test book deletion failure due to "User not authorized!"
+    - [ ] [+] Test repeated book deletion from user collection success
+    - [ ] ...
+
+***
+
 - [ ] **Get book by ISBN endpoint:** [GET /BookStore/v1/Book?{ISBN}](https://demoqa.com/swagger/#/BookStore/BookStoreV1BookGet)
     - [x] [+] Test book retrieval success
     - [x] [-] Test book retrieval error, "ISBN supplied is not available in Books Collection!"
