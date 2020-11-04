@@ -11,11 +11,11 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Add books to user endpoint:** [POST /BookStore/v1/Books](https://demoqa.com/swagger/#/BookStore/BookStoreV1BooksPost)
-    - [] [+] Add 1 book to user
-    - [] [+] Add several book to user
-    - [] [+] Add all books to user
-    - [] [-] Add 0 books to user
-    - [] ...
+    - [x] [+] Add 1 book to user
+    - [ ] [+] Add several book to user
+    - [ ] [+] Add all books to user
+    - [ ] [-] Add 0 books to user
+    - [ ] ...
 
 ***
 
