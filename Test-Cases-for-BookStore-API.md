@@ -11,5 +11,6 @@ Reference: https://demoqa.com/swagger
 ***
 
 - [ ] **Get book by ISBN endpoint:** [GET /BookStore/v1/Book?{ISBN}](https://demoqa.com/swagger/#/BookStore/BookStoreV1BookGet)
-    - [ ] [+] Test book retrieval success
-    - [ ] [-] Test book retrieval error, "ISBN supplied is not available in Books Collection!"
+    - [x] [+] Test book retrieval success
+    - [x] [-] Test book retrieval error, "ISBN supplied is not available in Books Collection!"
+    - [ ] ...
