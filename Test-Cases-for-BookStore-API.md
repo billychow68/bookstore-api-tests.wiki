@@ -33,6 +33,7 @@ Reference: https://demoqa.com/swagger
     - [x] [+] Test book deletion from user collection success
     - [ ] [-] Test book deletion failure due to "User Id not correct!"
     - [ ] [-] Test book deletion failure due to "User not authorized!"
+    - [ ] [-] Test book deletion failure due to "ISBN supplied is not available in User's Collection!"
     - [ ] [+] Test repeated book deletion from user collection success
     - [ ] ...
 
