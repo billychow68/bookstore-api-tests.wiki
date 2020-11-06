@@ -48,5 +48,6 @@ Reference: https://demoqa.com/swagger
 
 - [ ] **Replace a book by ISBN endpoint:** [PUT /BookStore/v1/Books?{ISBN}](https://demoqa.com/swagger/#/BookStore/BookStoreV1BooksByISBNPut)
     - [x] [+] Test book replacement success
-    - [x] [-] Test book replacement failure due to "ISBN supplied is not available in Books Collection!"
+    - [x] [-] Test book replacement failure due to "ISBN supplied is not available in User\'s Collection!"
+    - [ ] [-] Test book replacement failure due to "ISBN supplied is not available in Books Collection!"
     - [ ] ...
