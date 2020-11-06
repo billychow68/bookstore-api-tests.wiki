@@ -43,3 +43,10 @@ Reference: https://demoqa.com/swagger
     - [x] [+] Test book retrieval success
     - [x] [-] Test book retrieval error, "ISBN supplied is not available in Books Collection!"
     - [ ] ...
+
+***
+
+- [ ] **Replace a book by ISBN endpoint:** [PUT /BookStore/v1/Books?{ISBN}](https://demoqa.com/swagger/#/BookStore/BookStoreV1BooksByISBNPut)
+    - [ ] [+] Test book replacement success
+    - [ ] [-] Test book replacement failure due to invalid ISBN
+    - [ ] ...
